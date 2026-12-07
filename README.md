@@ -7,7 +7,7 @@
 <!-- games:start -->
 
 <a href="https://gianneangely.itch.io"><img src="./assets/games-header.svg" width="100%" alt="Games. All on itch.io."/></a>
-<a href="https://gianneangely.itch.io/kokage"><img src="./assets/game-kokage.svg" width="33.3%" alt="木陰 Kokage: A cozy fan-made visual novel about…. Play free on itch.io."/></a><a href="https://gianneangely.itch.io/owl-stare"><img src="./assets/game-owl-stare.svg" width="33.3%" alt="Owl Stare: a staring contest against owls. Play free on itch.io."/></a><a href="https://gianneangely.itch.io/claw-friends"><img src="./assets/game-claw-friends.svg" width="33.3%" alt="Claw Friends: a cozy 3D claw machine arcade. Play free on itch.io."/></a>
+<a href="https://gianneangely.itch.io/tea-and-tiles"><img src="./assets/game-tea-and-tiles.svg" width="33.3%" alt="Tea &amp; Tiles: Cozy Hong Kong mahjong at a tea-hou…. Play free on itch.io."/></a><a href="https://gianneangely.itch.io/kokage"><img src="./assets/game-kokage.svg" width="33.3%" alt="木陰 Kokage: A cozy fan-made visual novel about…. Play free on itch.io."/></a><a href="https://gianneangely.itch.io/owl-stare"><img src="./assets/game-owl-stare.svg" width="33.3%" alt="Owl Stare: a staring contest against owls. Play free on itch.io."/></a>
 
 <!-- games:end -->
 
