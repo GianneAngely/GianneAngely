@@ -5,7 +5,7 @@
 <!-- games:start -->
 
 <a href="https://gianneangely.itch.io"><img src="./assets/games-header.svg" width="100%" alt="Games. All on itch.io."/></a>
-<a href="https://gianneangely.itch.io/pieceful"><img src="./assets/game-pieceful.svg" width="33.3%" alt="Pieceful: a cozy jigsaw café with daily puzzl…. Play free on itch.io."/></a><a href="https://gianneangely.itch.io/tea-and-tiles"><img src="./assets/game-tea-and-tiles.svg" width="33.3%" alt="Tea &amp; Tiles: Cozy Hong Kong mahjong at a tea-hou…. Play free on itch.io."/></a><a href="https://gianneangely.itch.io/kokage"><img src="./assets/game-kokage.svg" width="33.3%" alt="木陰 Kokage: A cozy fan-made visual novel about…. Play free on itch.io."/></a>
+<a href="https://gianneangely.itch.io/scaredy-bat"><img src="./assets/game-scaredy-bat.svg" width="33.3%" alt="Scaredy Bat: a cozy cave game lit by echoes. Play free on itch.io."/></a><a href="https://gianneangely.itch.io/pieceful"><img src="./assets/game-pieceful.svg" width="33.3%" alt="Pieceful: a cozy jigsaw café, daily puzzles. Play free on itch.io."/></a><a href="https://gianneangely.itch.io/tea-and-tiles"><img src="./assets/game-tea-and-tiles.svg" width="33.3%" alt="Tea &amp; Tiles: cozy 3D Hong Kong mahjong. Play free on itch.io."/></a>
 
 <!-- games:end -->
 
